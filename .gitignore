@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+
+# Secrets & local env
+.env
+.env.*
+!.env.example
+
+# Benchmark outputs & temp sandboxes
+runs/
+repos/
+data/*.parquet
+.sandbox_tmp/
+*.log
